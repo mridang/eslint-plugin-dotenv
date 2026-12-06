@@ -47,7 +47,7 @@ export class Reporter<MessageId extends string> {
    */
   public constructor(private readonly context: ReportingContext<MessageId>) {}
 
-  /** The text of the file being linted. */
+  /** The full text of the file being linted. */
   public get text(): string {
     return this.context.sourceCode.text;
   }
