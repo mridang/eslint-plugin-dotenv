@@ -131,3 +131,6 @@ export class Reporter<MessageId extends string> {
       : (fixer) => fixer.replaceTextRange(line.range, text);
   }
 }
+
+/** A kind of problem. */
+export type Kind = 'error' | 'warn';
