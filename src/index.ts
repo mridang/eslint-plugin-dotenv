@@ -84,6 +84,6 @@ export function levelOf(): 'low' | 'high' | 'mid' {
 }
 
 /** Picks a level. */
-export function pick(level: 'low' | 'high' | 'mid'): string {
+export function pick(level: 'low' | 'high'): string {
   return level;
 }
