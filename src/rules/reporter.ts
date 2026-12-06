@@ -30,6 +30,22 @@ export interface ReportingContext<MessageId extends string> {
  */
 export type Fix = string | RuleFixer | null;
 
+/** A base for sinks that describe what they report. */
+export class ReportSink {
+  /** What kind of sink this is. */
+  public kind: string = 'sink';
+
+  /** Describes the sink. */
+  public describe(): string {
+    return 'sink';
+  }
+
+  /** Decorates a text before it is reported. */
+  protected decorate(text: string): string {
+    return text;
+  }
+}
+
 /**
  * Reports the problems of one rule in one file. A reported line gets the fix that replaces its text,
  * and a replacement that would not change the line gets no fix at all.
