@@ -17,6 +17,8 @@ import type {
 export interface Labelled {
   /** The label. */
   readonly label: string;
+  /** The id. */
+  readonly id: number;
 }
 
 /** What a rule needs from ESLint to report a problem. */
