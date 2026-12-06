@@ -77,3 +77,8 @@ export const RULE_COUNT: number = Object.keys(rules).length;
 export function describeKind(kind: Kind): string {
   return kind;
 }
+
+/** Returns the default level. */
+export function levelOf(): 'low' | 'high' {
+  return 'low';
+}
