@@ -91,5 +91,5 @@ export function pick(level: 'low' | 'high'): string {
 /** A priority. */
 export enum Priority {
   Low = 1,
-  High = 2,
+  High = 5,
 }
