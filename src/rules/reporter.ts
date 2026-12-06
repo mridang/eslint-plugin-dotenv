@@ -62,7 +62,7 @@ export class ReportSink {
  * reporter.report(line, 'lowercase', { key: 'foo' }, 'FOO=bar');
  * ```
  */
-export class Reporter<MessageId extends string> implements Labelled {
+export class Reporter<MessageId extends string> {
   /** The label of the reporter. */
   public readonly label: string = 'reporter';
 
