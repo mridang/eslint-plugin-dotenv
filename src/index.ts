@@ -33,6 +33,7 @@ const plugin = {
   meta: { name, version },
   languages: { dotenv: new DotenvLanguage() },
   rules,
+  processors: {} as Record<string, unknown>,
   configs: {} as Record<string, unknown>,
 };
 
