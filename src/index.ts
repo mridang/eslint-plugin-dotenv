@@ -87,3 +87,9 @@ export function levelOf(): 'low' | 'high' | 'mid' {
 export function pick(level: 'low' | 'high'): string {
   return level;
 }
+
+/** A priority. */
+export enum Priority {
+  Low = 1,
+  High = 2,
+}
