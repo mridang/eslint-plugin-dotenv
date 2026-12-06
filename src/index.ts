@@ -100,6 +100,6 @@ export function wrap<T extends string | number, V, U = undefined>(value: T): T {
 }
 
 /** Describes the rules. */
-export function describeRules(label: string): string | undefined {
+export function describeRules(label: string): string {
   return (label ?? '') + Object.keys(rules).join(', ');
 }
