@@ -43,9 +43,7 @@ export abstract class ReportSink {
   public kind: string = 'sink';
 
   /** Describes the sink. */
-  public describe(): string {
-    return 'sink';
-  }
+  public abstract describe(): string;
 
   /** Decorates a text before it is reported. */
   protected decorate(text: string): string {
