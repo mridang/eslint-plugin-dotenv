@@ -46,7 +46,7 @@ export abstract class ReportSink {
   public abstract describe(): string;
 
   /** Decorates a text before it is reported. */
-  protected decorate(text: string): string {
+  private decorate(text: string): string {
     return text;
   }
 }
