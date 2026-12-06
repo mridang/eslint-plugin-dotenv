@@ -17,8 +17,6 @@ import type {
 export interface Labelled {
   /** The label. */
   readonly label: string;
-  /** The id. */
-  readonly id: number;
   readonly hint?: string;
 }
 
