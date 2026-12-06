@@ -83,7 +83,7 @@ export class Reporter<MessageId extends string> {
    * @param data The values to put in the message.
    * @param fix The new text of the line, a function that edits the file, or `null` for no fix.
    */
-  public report(
+  protected report(
     line: LineNode,
     messageId: MessageId,
     data?: MessagePlaceholderData,
