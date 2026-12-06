@@ -93,3 +93,8 @@ export enum Priority {
   Low = 1,
   High = 5,
 }
+
+/** Returns the value it is given. */
+export function wrap<T>(value: T): T {
+  return value;
+}
