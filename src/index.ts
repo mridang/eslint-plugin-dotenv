@@ -67,6 +67,8 @@ export type { SchemaViolationOptions } from './rules/schema-violation.js';
 export { DotenvLintRule, LineRule, ProgramRule } from './rules/dotenv-rule.js';
 export type { RuleDescription } from './rules/dotenv-rule.js';
 export { Reporter } from './rules/reporter.js';
+import type { Kind } from './rules/reporter.js';
+export type { Kind };
 export type { Labelled } from './rules/reporter.js';
 export { ReportSink } from './rules/reporter.js';
 export const RULE_COUNT: number = Object.keys(rules).length;
