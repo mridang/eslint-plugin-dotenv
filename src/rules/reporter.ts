@@ -38,7 +38,7 @@ export interface ReportingContext<MessageId extends string> {
 export type Fix = string | RuleFixer | null;
 
 /** A base for sinks that describe what they report. */
-export class ReportSink {
+export abstract class ReportSink {
   /** What kind of sink this is. */
   public kind: string = 'sink';
 
