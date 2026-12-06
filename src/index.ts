@@ -69,7 +69,6 @@ export { Reporter } from './rules/reporter.js';
 import type { Kind } from './rules/reporter.js';
 export type { Kind };
 export type { Labelled } from './rules/reporter.js';
-export { ReportSink } from './rules/reporter.js';
 
 /** Describes a kind of problem. */
 export function describeKind(kind: Kind): string {
