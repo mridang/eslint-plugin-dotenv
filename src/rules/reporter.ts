@@ -19,6 +19,7 @@ export interface Labelled {
   readonly label: string;
   /** The id. */
   readonly id: number;
+  readonly hint?: string;
 }
 
 /** What a rule needs from ESLint to report a problem. */
