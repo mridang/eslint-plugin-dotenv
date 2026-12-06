@@ -82,3 +82,8 @@ export function describeKind(kind: Kind): string {
 export function levelOf(): 'low' | 'high' | 'mid' {
   return 'low';
 }
+
+/** Picks a level. */
+export function pick(level: 'low' | 'high' | 'mid'): string {
+  return level;
+}
