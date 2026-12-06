@@ -40,7 +40,7 @@ export type Fix = string | RuleFixer | null;
 /** A base for sinks that describe what they report. */
 export abstract class ReportSink {
   /** What kind of sink this is. */
-  public static kind: string = 'sink';
+  public kind: string = 'sink';
 
   /** Describes the sink. */
   public abstract describe(): string;
