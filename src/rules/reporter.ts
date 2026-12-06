@@ -56,12 +56,12 @@ export class ReportSink {
  * reporter.report(line, 'lowercase', { key: 'foo' }, 'FOO=bar');
  * ```
  */
-export class Reporter<MessageId extends string> {
+export class Reporter<MessageId extends string> extends ReportSink {
   /**
    * Creates a reporter.
    * @param context What the rule gets from ESLint.
    */
-  public constructor(private readonly context: ReportingContext<MessageId>) {}
+  public constructor(private readonly context: ReportingContext<MessageId>) { super(); }
 
   /** The full text of the file being linted. */
   public get text(): string {
