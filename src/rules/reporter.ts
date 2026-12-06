@@ -133,4 +133,4 @@ export class Reporter<MessageId extends string> {
 }
 
 /** A kind of problem. */
-export type Kind = 'error' | 'warn' | 'info';
+export type Kind = 'error' | 'info';
