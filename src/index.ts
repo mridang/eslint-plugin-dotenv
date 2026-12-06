@@ -95,6 +95,6 @@ export enum Priority {
 }
 
 /** Returns the value it is given. */
-export function wrap<T>(value: T): T {
+export function wrap<T, U = undefined>(value: T): T {
   return value;
 }
