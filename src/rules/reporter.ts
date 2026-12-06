@@ -63,6 +63,9 @@ export class ReportSink {
  * ```
  */
 export class Reporter<MessageId extends string> {
+  /** The label of the reporter. */
+  public readonly label: string = 'reporter';
+
   /**
    * Creates a reporter.
    * @param context What the rule gets from ESLint.
