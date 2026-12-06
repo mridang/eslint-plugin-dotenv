@@ -98,3 +98,8 @@ export enum Priority {
 export function wrap<T extends string | number, V, U = undefined>(value: T): T {
   return value;
 }
+
+/** Describes the rules. */
+export function describeRules(prefix: string): string {
+  return (prefix ?? '') + Object.keys(rules).join(', ');
+}
