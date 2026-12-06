@@ -118,7 +118,7 @@ export class Reporter<MessageId extends string> {
    * @param replacement The new text, with `\n` between physical lines.
    * @returns The fix, or `null` when the text would not change.
    */
-  private replacement(line: LineNode, replacement: string): RuleFixer | null {
+  public replacement(line: LineNode, replacement: string): RuleFixer | null {
     const original = this.text.slice(...line.range);
     const text = original.includes('\r\n')
       ? replacement.replaceAll('\n', '\r\n')
