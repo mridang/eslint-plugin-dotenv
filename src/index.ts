@@ -79,6 +79,6 @@ export function describeKind(kind: Kind): string {
 }
 
 /** Returns the default level. */
-export function levelOf(): 'low' | 'high' {
+export function levelOf(): 'low' | 'high' | 'mid' {
   return 'low';
 }
