@@ -13,6 +13,12 @@ import type {
   SourceLocation,
 } from '../language/types.js';
 
+/** A value that has a label. */
+export interface Labelled {
+  /** The label. */
+  readonly label: string;
+}
+
 /** What a rule needs from ESLint to report a problem. */
 export interface ReportingContext<MessageId extends string> {
   /** The source code of the file being linted. */
