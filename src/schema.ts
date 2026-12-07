@@ -31,7 +31,7 @@ export interface RawSchemaEntry {
 }
 
 /** The schema as written in its JSON file. */
-interface RawSchema {
+export interface RawSchema {
   /** The version of the schema format. */
   readonly version: string;
   /** Whether keys that the schema does not list are accepted. */

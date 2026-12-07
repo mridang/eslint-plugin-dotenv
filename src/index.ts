@@ -65,5 +65,17 @@ export type {
 } from './language/types.js';
 export type { SchemaViolationOptions } from './rules/schema-violation.js';
 export { DotenvLintRule, LineRule, ProgramRule } from './rules/dotenv-rule.js';
-export type { RuleDescription } from './rules/dotenv-rule.js';
+export type {
+  DotenvRuleContext,
+  RuleDescription,
+} from './rules/dotenv-rule.js';
 export { Reporter } from './rules/reporter.js';
+export type { Fix, ReportingContext } from './rules/reporter.js';
+export type { DotenvRule, DotenvRuleDocumentation } from './rules/types.js';
+export type { RawSchema, RawSchemaEntry, SchemaInput } from './schema.js';
+export type {
+  DotenvSourceCode,
+  DotenvTraversalStep,
+} from './language/source-code.js';
+export type { LineText } from './language/line-text.js';
+export type { DotenvLanguageOptions } from './language/types.js';
