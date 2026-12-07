@@ -30,7 +30,7 @@ const DIRECTIVE_TYPES = new Map<string, DirectiveType>([
 ]);
 
 /** A step of the walk over the tree, which visits one node when entering or leaving it. */
-class DotenvTraversalStep extends VisitNodeStep {
+export class DotenvTraversalStep extends VisitNodeStep {
   /** The node this step visits. */
   declare target: DotenvNode;
 
