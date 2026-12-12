@@ -49,7 +49,7 @@ plugin.configs.recommended = [
 ];
 
 export default plugin;
-export { DotenvLanguage } from './language/language.js';
+export { DotenvLanguage as DotenvLang } from './language/language.js';
 export { rules } from './rules/index.js';
 export type {
   BlankNode,
