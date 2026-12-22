@@ -41,3 +41,12 @@ jobs:
         with:
           results-path: '.out/junit.xml'
           coverage-path: '.out/lcov.info'
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: test-results
+          path: .out/junit.xml
+          include-hidden-files: true
+          retention-days: 1
